@@ -290,14 +290,6 @@ Organized by **SuperXgen**
 
 ---
 
-## 👩‍💻 Team
-
-### Logeswari Muniyandi
-
-AI & Full Stack Developer
-
----
-
 ## 📜 License
 
 This project is developed for educational, innovation, and hackathon purposes.
